@@ -1,0 +1,50 @@
+{
+  "name": "rest-api-client",
+  "displayName": "Rest API Client",
+  "description": "A lightweight REST API testing client for VS Code.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:restApiClient.open"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "restApiClient.open",
+        "title": "Rest API Client: Open"
+      }
+    ]
+  },
+  "bin": {
+    "rac": "cli/rac.js"
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -watch -p .",
+    "package": "vsce package",
+    "lint": "echo 'no lint configured'"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.10.8",
+    "@grpc/proto-loader": "^0.7.13",
+    "axios": "^1.6.8",
+    "eventsource": "^2.0.2",
+    "node-fetch": "^2.6.12",
+    "ws": "^8.16.0",
+    "yaml": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/eventsource": "^1.1.10",
+    "@types/ws": "^8.5.10",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  }
+}
